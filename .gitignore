@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Build artifacts
+dist/
+build/
+coverage/
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+# Python packaging
+*.egg-info/
+
+# TypeScript incremental metadata
+*.tsbuildinfo
+
+# Generated JS from TS configs
+apps/web/vite.config.js
+apps/web/vite.config.d.ts
